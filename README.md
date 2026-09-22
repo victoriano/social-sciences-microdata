@@ -38,11 +38,15 @@ social-sciences-microdata/
 │   │   ├── docs/
 │   │   ├── pipelines/
 │   │   └── utils/
-│   └── epf_ine/                           ← INE Encuesta de Presupuestos Familiares
+│   ├── epf_ine/                           ← INE Encuesta de Presupuestos Familiares
+│   │   ├── analysis/
+│   │   ├── docs/
+│   │   ├── pipelines/
+│   │   └── utils/
+│   └── nacimientos_ine/                   ← INE monthly births per 100k women aged 15-44
 │       ├── analysis/
 │       ├── docs/
-│       ├── pipelines/
-│       └── utils/
+│       └── pipelines/
 ├── USA/                                   ← USA-specific data sources
 │   └── [Future USA-specific datasets]
 ├── utils/                                 ← Shared utilities and constants
@@ -61,6 +65,7 @@ social-sciences-microdata/
 ### 🇪🇸 Spain-Specific Sources
 - **Barómetro del CIS**: Monthly public-opinion microdata published by the Centro de Investigaciones Sociológicas (since 2013)
 - **Encuesta de Presupuestos Familiares (INE)**: Annual household budget survey with ECOICOP expenditure codes (since 2016, including fixed-width 2023)
+- **Nacimientos (INE)**: Monthly births since 1941 per day per 100,000 women aged 15-44, from the Movimiento Natural de la Población and the Estadística Continua de Población
 
 ### 🇺🇸 USA-Specific Sources
 - *Future datasets focusing on US education, labor, and social policies*
